@@ -44,4 +44,5 @@ class FitnessRepositoryImp @Inject constructor(
             listener.remove()
         }
     }
+
 }
