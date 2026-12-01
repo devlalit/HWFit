@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "333831875603",
+    "project_id": "minwise-a8a59",
+    "storage_bucket": "minwise-a8a59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333831875603:android:6e00c07e98278667d663e6",
+        "android_client_info": {
+          "package_name": "com.example.healthwithfitness"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhsyHJN7BzVyQznItX2WLpPY9APtNuD4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
